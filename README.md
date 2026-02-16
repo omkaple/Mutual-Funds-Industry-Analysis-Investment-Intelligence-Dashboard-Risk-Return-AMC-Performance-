@@ -1,0 +1,2 @@
+# Mutual-Funds-Industry-Analysis-Investment-Intelligence-Dashboard-Risk-Return-AMC-Performance-
+Analyzed 814 mutual fund schemes across Equity, Debt, Hybrid, and Solution-Oriented categories to evaluate returns, risk, and cost efficiency. Assessed 1Y, 3Y, and 5Y performance, AMC consistency, expense ratios, and fund size to identify top performers. Built a dashboard delivering actionable investment insights and risk–return analysis.
